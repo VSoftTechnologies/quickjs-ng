@@ -12,3 +12,5 @@ CMakeUserPresets.json
 fuzz
 .vscode/
 microbench*.txt
+/Win32
+/Win64
